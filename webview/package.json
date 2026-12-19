@@ -12,7 +12,7 @@
   "dependencies": {
     "@tremolo-ui/react": "^0.9.0",
     "antd": "^5.20.2",
-    "juce-framework-frontend-mirror": "^7.0.11",
+    "juce-framework-frontend-mirror": "^8.0.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-icons": "^5.4.0"
